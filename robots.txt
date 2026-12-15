@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://xoxoju-ops.github.io/web-shikaku-guide/sitemap.xml
+Sitemap: https://xoxoju-ops.github.io/web_shikaku_guide/sitemap.xml
