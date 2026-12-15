@@ -1,2 +1,5 @@
 /* site accent overrides */
 :root{--accent:#3d4a8a;--accent-soft:#e8eaf4;}
+/* ・はメタ行の直下の2つだけに出す（内部のnwスパンに付かないように） */
+.top-lead__meta span+span::before{content:none;margin:0}
+.top-lead__meta>span+span::before{content:"・";margin:0 .5em;color:var(--rule)}
