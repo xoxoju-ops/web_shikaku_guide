@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="たびのしおり">
+  <rect width="64" height="64" rx="14" fill="#2f6a5f"/>
+  <path d="M14 34.5 50.5 16l-9.2 33-9.6-12.2L14 34.5z" fill="#ffffff"/>
+  <path d="M50.5 16 31.7 36.8" stroke="#2f6a5f" stroke-width="1.6" fill="none"/>
+  <path d="M31.7 36.8 29.4 45l-2.6-9.1" fill="#cfdedb"/>
+</svg>
