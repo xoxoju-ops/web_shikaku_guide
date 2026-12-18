@@ -18,3 +18,17 @@
 @media(max-width:400px){
   .cat-index__grid{grid-template-columns:1fr}
 }
+
+/* 記事一覧：写真を大きく見せるカードに（2026-12-18 写真増量） */
+.top-latest a{grid-template-columns:176px 1fr;gap:18px;align-items:center}
+.top-latest__thumb{width:100%}
+@media(max-width:980px){
+  .top-latest a{grid-template-columns:132px 1fr}
+}
+@media(max-width:720px){
+  .top-latest a{grid-template-columns:1fr;gap:10px;padding:16px 0 18px;align-items:start}
+  .top-latest__thumb img{aspect-ratio:16/10}
+  .top-latest__cat{font-size:11px}
+  .top-latest__ttl{font-size:14px;line-height:1.7}
+  .top-latest__date{margin-top:4px}
+}
