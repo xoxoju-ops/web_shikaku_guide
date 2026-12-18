@@ -3,3 +3,18 @@
 /* ・はメタ行の直下の2つだけに出す（内部のnwスパンに付かないように） */
 .top-lead__meta span+span::before{content:none;margin:0}
 .top-lead__meta>span+span::before{content:"・";margin:0 .5em;color:var(--rule)}
+
+/* 資格別に読む（2026-12-18 追加） */
+.cat-index{padding:0 0 clamp(38px,5vw,64px)}
+.cat-index__grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.cat-index__name{font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--accent);padding-bottom:8px;border-bottom:1px solid var(--ink)}
+.cat-index__group ul{padding-top:6px}
+.cat-index__group li{border-bottom:1px solid var(--rule-soft)}
+.cat-index__group a{display:block;padding:9px 0;font-size:12px;line-height:1.7;color:var(--sub)}
+.cat-index__group a:hover{color:var(--accent)}
+@media(max-width:720px){
+  .cat-index__grid{grid-template-columns:1fr 1fr;gap:16px 18px}
+}
+@media(max-width:400px){
+  .cat-index__grid{grid-template-columns:1fr}
+}
